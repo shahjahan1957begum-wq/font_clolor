@@ -1,0 +1,14 @@
+h1{
+    color:darkblue;
+    background-color: blue;
+}
+.first{
+    color:darkviolet;
+}
+.second{
+    color:darkorange;
+    background-color: gold;
+}
+.third{
+    background-color:rgb(125, 226, 192);
+}
